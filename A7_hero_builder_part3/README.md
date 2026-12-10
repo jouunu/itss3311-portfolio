@@ -10,7 +10,7 @@ This Python program simulates a hero's battle and prints a battle report. It the
 4. Enter a level (1-20) and the number of rounds when asked.
 
 ## Screenshot
-![Hero Builder running](Hero_Build_Part3.png)
+![Hero Builder running](screenshot_hero_build_part3.png)
 
 ## AI and outside help
 I used Copilot for one debugging hint and Claude AI to review my finished code against the checklist. I wrote the code myself.
